@@ -1,1 +1,1 @@
-# kucoin
+# kucoin q
